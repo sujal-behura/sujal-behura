@@ -6,11 +6,11 @@
 
 ## 👨‍💻 About Me
 
-I’m a **B.Com graduate** with a strong interest in data analytics. I enjoy cleaning messy datasets, building interactive dashboards, and uncovering insights that help teams make better decisions.
+I’m a **Data Analyst** with a background in Commerce (**B.Com**) focused on turning complex datasets into actionable business insights. I specialize in data cleaning, building interactive dashboards, and delivering reports that help teams make data-driven decisions.
 
-- 📊 Undergoing Data Analytics training at **ExcelR**, Bengaluru
-- 🌱 Currently strengthening **SQL** and **Python** skills
-- 🤝 Open to internships and entry-level **Data Analyst / MIS / BI Analyst** roles
+- 📊 Skilled in end-to-end **Data Analytics** workflows and business reporting
+- 🛠️ Proficient in **SQL, Python, Power BI, Tableau,** and **Advanced Excel**
+- 🤝 Open to **Data Analyst / MIS / BI Analyst** roles and collaborations
 
 ---
 
