@@ -1,5 +1,5 @@
 <h1>Hi 👋, I'm Sujal Behura</h1>
-<h3>📊 Aspiring Data Analyst | Excel • Power BI • Tableau • SQL (Learning)</h3>
+<h3>📊 Data Analyst | Excel • Power BI • Tableau • SQL </h3>
 <p><b>Turning raw data into clear business decisions</b><br>📍 Bengaluru, Karnataka, India</p>
 
 ---
